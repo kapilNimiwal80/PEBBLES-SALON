@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Homepage</title>
+    <link rel="icon" href="img/fav.png" type="image/x-icon">
+    <!-- <link rel="stylesheet" href="css/bootstrap.css"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/font-awesome.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <!-- loader  -->
+    <div class="loader-wrapper" style="display: none;">
+        <div class="loader">
+            <img src="img/logo.png" alt="">
+        </div>
+    </div>
+    <div class="overlay" style="display:none"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg">
+                        <a class="navbar-brand" href="index.html">
+                            <!-- <img src="img/logo.png" alt=""> -->
+                            THE PEBBLES SALON
+                        </a>
+
+                        <button class="navbar-toggler" type="button">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item active">
+                                    <a class="nav-link" href="index.html">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" type="button" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasWithBothOptions"
+                                        aria-controls="offcanvasWithBothOptions" href="javascript:void(0);">My
+                                        Bookings</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="javascript:void(0);">Cart</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="javascript:void(0);">Contact: 077998 08884</a>
+                                </li>
+                            </ul>
+
+                            <div class="extra_nav">
+                                <ul class="navbar-nav ms-auto">
+                                    <li class="nav-item login_btn">
+                                        <a class="nav-link extra_btn" href="login.html">Log in</a>
+                                    </li>
+                                    <li class="nav-item sign_up_btn">
+                                        <a class="nav-link extra_btn" href="signup.html">Sign up</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!--  ======= User DropDown =========  -->
+                        <div class="nav-item dropdown user_dropdown">
+                            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <img src="img/user.png" alt="">
+                            </button>
+                            <div class="dropdown-menu" aria-labelledby="user-drop">
+                                <div class="user_info">
+                                    <div class="user_name">
+                                        <div>Alex Smith</div>
+                                        <div class="user_email">
+                                            <small>alexsmith#2000@gmail.com</small>
+                                        </div>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <a href="#!">My Profile</a>
+                                        </li>
+                                        <li>
+                                            <a href="#!">Logout</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas offcanvas-top" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+            aria-labelledby="offcanvasWithBothOptionsLabel">
+            <div class="booking-cards">
+                <!-- CARD 1 -->
+                <div class="booking-card active-card">
+                    <div class="booking-card-header">
+                        <p class="date">13 Nov 2025, Thu</p>
+                        <span class="status-tag today">Today</span>
+                    </div>
+
+                    <p class="slot"><strong>Slot:</strong> 02:30 PM</p>
+                    <p class="stylist"><strong>Stylists:</strong> Manish & Anu</p>
+                    <p class="services"><strong>Services:</strong> Hair Spa, Manicure, Pedicure</p>
+
+                    <div class="booking-actions">
+                        <button class="btn contact-btn">Contact us</button>
+                        <button class="btn reschedule-btn">Reschedule Booking</button>
+                    </div>
+                </div>
+                <!-- CARD 2 -->
+                <div class="booking-card">
+                    <div class="booking-card-header">
+                        <p class="date">2 Aug 2025, Mon</p>
+                        <span class="status-tag previous">Previous</span>
+                    </div>
+
+                    <p class="slot"><strong>Slot:</strong> 02:30 PM</p>
+                    <p class="stylist"><strong>Stylists:</strong> Manish & Anu</p>
+                    <p class="services"><strong>Services:</strong> Hair Spa, Manicure, Pedicure</p>
+
+                    <div class="booking-actions">
+                        <button class="btn view-btn">View bill</button>
+                        <button class="btn reschedule-disabled">Reschedule Booking</button>
+                    </div>
+                </div>
+                <!-- CARD 3 -->
+                <div class="booking-card">
+                    <div class="booking-card-header">
+                        <p class="date">18 Sep 2025, Fri</p>
+                        <span class="status-tag previous">Previous</span>
+                    </div>
+
+                    <p class="slot"><strong>Slot:</strong> 02:30 PM</p>
+                    <p class="stylist"><strong>Stylists:</strong> Manish & Anu</p>
+                    <p class="services"><strong>Services:</strong> Hair Spa, Manicure, Pedicure</p>
+
+                    <div class="booking-actions">
+                        <button class="btn view-btn">View bill</button>
+                        <button class="btn reschedule-disabled">Reschedule Booking</button>
+                    </div>
+                </div>
+                <!-- CARD 4 -->
+                <div class="booking-card">
+                    <div class="booking-card-header">
+                        <p class="date">24 Oct 2025, Sun</p>
+                        <span class="status-tag previous">Previous</span>
+                    </div>
+
+                    <p class="slot"><strong>Slot:</strong> 02:30 PM</p>
+                    <p class="stylist"><strong>Stylists:</strong> Manish & Anu</p>
+                    <p class="services"><strong>Services:</strong> Hair Spa, Manicure, Pedicure</p>
+
+                    <div class="booking-actions">
+                        <button class="btn view-btn">View bill</button>
+                        <button class="btn reschedule-disabled">Reschedule Booking</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="banner notification-banner">
+        <marquee>👉 Save more as you add more - The Pebbles Hair and Beauty Unisex salon, Kondapur 👉 Save more as you
+            add more - The Pebbles Hair and Beauty Unisex salon, Kondapur 👉 Save more as you add more - The Pebbles
+            Hair and Beauty Unisex salon, Kondapur</marquee>
+    </div>
+    <div class="category-menu">
+        <ul>
+            <li><a href="#" class="active">Haircut & Styling</a></li>
+            <li><a href="#">Wash & Blowdry</a></li>
+            <li><a href="#">Hair colors</a></li>
+            <li><a href="#">Highlights</a></li>
+            <li><a href="#">Advance Hair colors</a></li>
+            <li><a href="#">Hair Spa</a></li>
+            <li><a href="#">Hair Rebonding</a></li>
+            <li><a href="#">Keratin & Cysteine</a></li>
+            <li><a href="#">Hair Botox</a></li>
+            <li><a href="#">Hair Nanoplastia</a></li>
+        </ul>
+    </div>
+
+
+
+
+    <!-- Services Grid -->
+    <section class="listing-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-img-box">
+                                <img src="img/service-img1.png" alt="">
+                                <button class="add-btn">Add</button>
+                            </div>
+                            <h3 class="card-title">Straightening/Smoothing/Rebonding treatments</h3>
+
+                            <p class="description">Achieve sleek, frizz-free, effortlessly smooth hair with lasting
+                                shine.</p>
+                            <div class="price priceBox">
+                                <span class="price-text">₹550/-</span>
+
+                                <p class="rating">
+                                    <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M9.51074 0L11.7559 6.90983H19.0213L13.1435 11.1803L15.3886 18.0902L9.51074 13.8197L3.63289 18.0902L5.87803 11.1803L0.000177383 6.90983H7.2656L9.51074 0Z"
+                                            fill="#FFC400" />
+                                    </svg>
+                                    <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M9.51074 0L11.7559 6.90983H19.0213L13.1435 11.1803L15.3886 18.0902L9.51074 13.8197L3.63289 18.0902L5.87803 11.1803L0.000177383 6.90983H7.2656L9.51074 0Z"
+                                            fill="#FFC400" />
+                                    </svg>
+                                    <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M9.51074 0L11.7559 6.90983H19.0213L13.1435 11.1803L15.3886 18.0902L9.51074 13.8197L3.63289 18.0902L5.87803 11.1803L0.000177383 6.90983H7.2656L9.51074 0Z"
+                                            fill="#FFC400" />
+                                    </svg>
+                                    <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M9.51074 0L11.7559 6.90983H19.0213L13.1435 11.1803L15.3886 18.0902L9.51074 13.8197L3.63289 18.0902L5.87803 11.1803L0.000177383 6.90983H7.2656L9.51074 0Z"
+                                            fill="#FFC400" />
+                                    </svg>
+                                    <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M9.51074 0L11.7559 6.90983H19.0213L13.1435 11.1803L15.3886 18.0902L9.51074 13.8197L3.63289 18.0902L5.87803 11.1803L0.000177383 6.90983H7.2656L9.51074 0Z"
+                                            fill="#8A8A8A" />
+                                    </svg>
+
+                                    (246)
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 right-filters">
+                    <div class="cart-panel">
+
+                        <h2 class="cart-title">CART</h2>
+
+                        <h3 class="add-service">Added Services</h3>
+                        <div class="cart-services">
+                            <div class="cart-service-item">
+                                <a class="cart-service-info"  data-bs-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample">
+                                    <span class="cart-service-name"> <span class="service-count">1</span> Women's
+                                        Haircut and Styling</span>
+                                    <span class="cart-  service-price">₹550/- <span class="cart-discount-tag">Discount
+                                            applied</span></span>
+                                </a>
+                                <div class="collapse" id="collapseExample">
+                                    <ul class="service-info">
+                                <li class="service-info-item"> <b>Products:</b> Loreal Professional </li>
+                                <li class="service-info-item"> <b>Majiral Hair Length:</b> Small</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="terms-text">
+                            <strong class="highlight">Terms & Conditions:</strong> Your total bill could be varied according to
+                            the
+                            consultation and a few factors such as hair type, hair analysis, hair length etc.
+                        </p>
+
+
+                        <!-- People also booked -->
+                        <h3 class="people-title">People also booked</h3>
+                        <div class="people-list">
+                            <div class="people-item">
+                                <div class="offer-img-box">
+                                    <img class="people-img" src="img/service-img1.png" />
+                                    <span class="off-text"> at 10% off</span>
+                                    <a href="#" class="add-icon"> <svg width="7" height="7" viewBox="0 0 7 7"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M2.47295 6.13184V3.65984H0.000953138V2.47184H2.47295V-0.000164509H3.66095V2.47184H6.14495V3.65984H3.66095V6.13184H2.47295Z"
+                                                fill="white" />
+                                        </svg>
+                                    </a>
+                                </div>
+                                <span class="people-name">Hair Botox</span>
+                            </div>
+
+                            <div class="people-item">
+                                <div class="offer-img-box">
+                                    <img class="people-img" src="img/service-img1.png" />
+                                    <span class="off-text"> at 10% off</span>
+                                    <a href="#" class="add-icon"> <svg width="7" height="7" viewBox="0 0 7 7"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M2.47295 6.13184V3.65984H0.000953138V2.47184H2.47295V-0.000164509H3.66095V2.47184H6.14495V3.65984H3.66095V6.13184H2.47295Z"
+                                                fill="white" />
+                                        </svg>
+                                    </a>
+                                </div>
+                                <span class="people-name">Hair Botox</span>
+                            </div>
+                            <div class="people-item">
+                                <div class="offer-img-box">
+                                    <img class="people-img" src="img/service-img1.png" />
+                                    <span class="off-text"> at 10% off</span>
+                                    <a href="#" class="add-icon"> <svg width="7" height="7" viewBox="0 0 7 7"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M2.47295 6.13184V3.65984H0.000953138V2.47184H2.47295V-0.000164509H3.66095V2.47184H6.14495V3.65984H3.66095V6.13184H2.47295Z"
+                                                fill="white" />
+                                        </svg>
+                                    </a>
+                                </div>
+                                <span class="people-name">Hair Botox</span>
+                            </div>
+                        </div>
+
+                        <!-- Date slot -->
+                        <h3 class="people-title">Book your slot</h3>
+
+                        <div class="slot-days">
+                            <div class="slot-day active"><span class="day">Fri</span><span class="date">07</span></div>
+                            <div class="slot-day"><span class="day">Sat</span><span class="date">08</span></div>
+                            <div class="slot-day"><span class="day">Sun</span><span class="date">09</span></div>
+                            <div class="slot-day"><span class="day">Mon</span><span class="date">10</span></div>
+                            <div class="slot-day"><span class="day">Tue</span><span class="date">11</span></div>
+                            <div class="slot-day"><span class="day">Wed</span><span class="date">12</span></div>
+                            <div class="slot-day"><span class="day">Thu</span><span class="date">13</span></div>
+                        </div>
+
+                        <!-- Time selection grid -->
+                        <div class="time-grid">
+                            <div class="time-item">10:00 AM</div>
+                            <div class="time-item">10:30 AM</div>
+                            <div class="time-item">11:00 AM</div>
+                            <div class="time-item">11:30 AM</div>
+                            <div class="time-item">12:00 PM</div>
+                            <div class="time-item">12:30 PM</div>
+                            <div class="time-item">01:00 PM</div>
+                            <div class="time-item">01:30 PM</div>
+                            <div class="time-item">02:00 PM</div>
+                            <div class="time-item">02:30 PM</div>
+                            <div class="time-item">03:00 PM</div>
+                            <div class="time-item">03:30 PM</div>
+                            <div class="time-item">04:00 PM</div>
+                            <div class="time-item">04:30 PM</div>
+                            <div class="time-item">05:00 PM</div>
+                            <div class="time-item">05:30 PM</div>
+                            <div class="time-item">06:00 PM</div>
+                            <div class="time-item">06:30 PM</div>
+                            <div class="time-item">07:00 PM</div>
+                            <div class="time-item">07:30 PM</div>
+                            <div class="time-item">08:00 PM</div>
+                            <div class="time-item">08:30 PM</div>
+                            <div class="time-item">09:00 PM</div>
+                        </div>
+
+                        <!-- Stylist input -->
+                        <h3 class="input-label">Preferred stylist</h3>
+                        <input class="input-field" type="text" placeholder="Mention the stylists (optional)" />
+
+                        <h3 class="input-label">Your details</h3>
+                        <input class="input-field" type="text" placeholder="Your Name" />
+                        <input class="input-field" type="text" placeholder="Your mobile number" />
+
+                        <!-- Payment -->
+                        <div class="payment-row">
+                            <span class="pay-text"><b>Payment:</b> To be done at Salon</span>
+                            <span class="pay-total"> <span class="highlight">Total amount:</span> ₹2,500/-  <span class="old-price"> ₹4350/- </span> </span>
+                        </div>
+
+                        <button class="book-btn">Book slot</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- Back to Top -->
+    <a href="javascript:void(0)" id="scroll" style="display: none;">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+
+    <!-- Optional JavaScript -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <!-- <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
+        integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
+        integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
+        crossorigin="anonymous"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

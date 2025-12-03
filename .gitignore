@@ -1,0 +1,5 @@
+.env
+mysql_db_table_schema.txt
+mysqlschma.txt
+node_modules/
+.next/
