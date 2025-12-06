@@ -65,13 +65,18 @@ export default function CartSlotSelector() {
         <input className="form-control auth-input mb-2" placeholder="Your Name" value={name} onChange={e=>setName(e.target.value)} />
         <input className="form-control auth-input" placeholder="Your mobile number" value={mobile} onChange={e=>setMobile(e.target.value)} inputMode="numeric" maxLength={10} />
       </div>
-      <div className="d-flex justify-content-between align-items-center mt-3">
-        <span>Payment: To be done at Salon</span>
-        <span style={{color:'#BC0000', fontWeight:700}}>Total amount: ₹2,500/- ~₹3450/-</span>
-      </div>
-      <div className="mt-3">
-        <button className="btn auth-primary-btn book-slot-btn" onClick={handleBook}>Book slot</button>
-      </div>
+       <div className="bottom-bar">
+            <div className="price-details">
+              <div className="left">
+                Payment: <span>To be done at Salon</span>
+              </div>
+              <div className="right">
+                <span className="highlight"> Amount:</span> <span className="amount">668</span>
+                <span className="cut">₹3450/-</span>
+              </div>
+            </div>
+            <button className="add-btn" >Add to Cart</button>
+          </div>
     </>
   );
 }

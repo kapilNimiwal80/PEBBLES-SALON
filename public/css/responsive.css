@@ -49,82 +49,120 @@
 @media (max-width: 1199.98px) {
   .navbar-brand {
     font-size: 20px;
-}
-.categories {
+  }
+
+  .categories {
     gap: 12px;
     margin: 20px 16px;
-}
-.categorie-title {
+  }
+
+  .categorie-title {
     padding: 8px;
     font-size: 14px;
     font-weight: 500;
-}
-.category-card {
+  }
+
+  .category-card {
     width: 130px;
     height: 100px;
-}
-.services-header h1 {
+  }
+
+  .services-header h1 {
     font-size: 24px;
     max-width: 90%;
     margin-inline: auto;
-}
-.services-grid {
+  }
+
+  .services-grid {
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-}
-.filters span {
+  }
+
+  .filters span {
     font-size: 14px;
-}
-.card-title {
+  }
+
+  .card-title {
     font-size: 15px;
-}
-.description {
+  }
+
+  .description {
     font-size: 14px;
-}
-.service-card .price {
+  }
+
+  .service-card .price {
     font-size: 15px;
-}
-.save-more h2 {
+  }
+
+  .save-more h2 {
     font-size: 18px;
-}
+  }
 }
 
 @media (max-width: 991.98px) {
+  .inner-side-box {
+    margin-inline: 16px;
+  }
+
+  .category-sidebar {
+    padding: 24px 8px;
+    flex: 0 0 110px;
+  }
+
+  .category-pill span {
+    font-size: 12px;
+    font-weight: 400;
+  }
+
+  .category-pill img {
+    height: 88px;
+  }
+
   .right-filters {
     position: fixed;
     right: 0px;
     padding-right: 0px;
     transform: translateX(100%);
-}
-.offcanvas.offcanvas-top {
+  }
+
+  .offcanvas.offcanvas-top {
     top: 104px;
     min-height: calc(100dvh - 104px);
     overflow: auto;
-}
-.booking-cards {
+  }
+
+  .booking-cards {
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-}
-.offcanvas-backdrop {
+  }
+
+  .offcanvas-backdrop {
     top: 0;
-}
-.booking-cards .date {
+  }
+
+  .booking-cards .date {
     font-size: 16px;
-}
-.booking-cards .slot, .booking-cards .stylist, .booking-cards .services {
+  }
+
+  .booking-cards .slot,
+  .booking-cards .stylist,
+  .booking-cards .services {
     font-size: 14px;
     margin-bottom: 4px;
-}
-.booking-cards .btn {
+  }
+
+  .booking-cards .btn {
     padding: 8px 11px;
     font-size: 14px;
-}
-.offcanvas  .booking-cards {
+  }
+
+  .offcanvas .booking-cards {
     margin-inline: 12px;
     margin-top: 14px;
-}
-.booking-cards .booking-card-header {
+  }
+
+  .booking-cards .booking-card-header {
     margin-bottom: 4px;
-}
+  }
 
   #header .navbar-brand img {
     max-height: 32px;
@@ -144,6 +182,8 @@
     right: 0px;
     padding: 0;
     z-index: 1;
+    border: 0;
+    background: transparent;
   }
 
   .navbar-toggler:before {
@@ -165,7 +205,7 @@
     -ms-transition: all 0.3s ease;
     transition: all 0.3s ease;
     position: absolute;
-    bottom: 12px;
+    bottom: 14px;
     right: 0;
     display: block;
     height: 2px;
@@ -271,7 +311,7 @@
   }
 
   .is-sticky .collapse:not(.show) {
-    padding-top: 75px;
+    padding-top: 10px;
   }
 
   .mobile_logo img {
@@ -378,23 +418,173 @@
 }
 
 @media (max-width: 767.98px) {
+  .input-field {
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+  .tab-item {
+    font-size: 14px;
+}
+.item-name {
+    font-size: 14px;
+}
+.item-price {
+    font-size: 14px;
+}
+  .category-right {
+    width: 100%;
+  }
+
+  .inner-side-box {
+    flex-wrap: wrap;
+  }
+
+  .category-main {
+    padding-bottom: 0;
+  }
+
+  .category-right {
+    padding-top: 0;
+  }
+
+  .category-menu ul li a {
+    font-size: 14px;
+  }
+
+  .main-category-box {
+    flex: 1 1 calc(100% - 110px);
+    width: 100%;
+  }
+
+  .category-main-header {
+    flex-wrap: wrap;
+  }
+
+  .cart-service-info {
+    gap: 10px;
+  }
+
+  .category-menu ul {
+    padding: 0 16px;
+  }
+
+  .service-count {
+    width: 18px;
+    height: 18px;
+    font-size: 10px;
+    font-weight: 400;
+  }
+
+  .subtab {
+    padding: 8px 8px;
+    font-size: 14px;
+  }
+
+  .category-title {
+    font-size: 16px;
+  }
+
+  .step-info {
+    font-size: 14px;
+  }
+
+  .cart-service-name {
+    font-size: 14px;
+  }
+
+  .step-title {
+    font-size: 15px;
+  }
+
+  .inner-side-box {
+    gap: 10px;
+  }
+
+  .explore-list .form-check {
+    font-size: 14px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .explore-list li {
+    padding: 12px 10px;
+  }
+
+  .cart-discount-tag {
+    display: block;
+    min-width: max-content;
+  }
+
+  .explore-header {
+    margin-bottom: 10px;
+  }
+
+  .related-box .related-title {
+    font-size: 14px;
+  }
+
+  .package-card .pkg-name {
+    font-size: 14px;
+  }
+
+  .navbar-brand {
+    font-size: 16px;
+  }
+
+  .cart-service-name {
+    font-size: 14px;
+  }
+
+  .terms-text {
+    font-size: 14px;
+  }
+
+  .service-info li {
+    font-size: 14px;
+  }
+
+  .input-label {
+    font-size: 18px;
+  }
+
+  .slot-day {
+    font-size: 14px;
+  }
+
+  .time-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .time-item {
+    font-size: 14px;
+  }
+
   .categories {
     flex-wrap: wrap;
-}
-.services-header h1 {
+  }
+
+  .services-header h1 {
     font-size: 20px;
-}
-.search-bar input {
+  }
+
+  .search-bar input {
     padding: 10px 16px;
-}
-.search-bar button {
+  }
+
+  .search-bar button {
     top: 8px;
-}
-.add-btn {
+  }
+
+  .add-btn {
     font-size: 14px;
     padding: 5px 16px;
     margin: 8px;
-}
+  }
+
   p {
     font-size: 15px;
   }
@@ -409,7 +599,7 @@
     padding-top: 0;
   }
 
-  
+
 
 }
 
@@ -418,45 +608,56 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
   }
+
   .offcanvas.offcanvas-top {
-      top: 87px;
-      min-height: calc(100dvh - 87px);
-      overflow: auto;
+    top: 87px;
+    min-height: calc(100dvh - 87px);
+    overflow: auto;
   }
 }
 
+
 @media (max-width: 575.98px) {
+
   .offcanvas.offcanvas-top {
     top: 90px;
     min-height: calc(100dvh - 90px);
     overflow: auto;
-}
-.booking-cards {
+  }
+
+  .booking-cards {
     grid-template-columns: repeat(1, 1fr);
-}
+  }
 
   .services-header h1 {
     max-width: 100%;
-}
-.filters {
+  }
+
+  .filters {
     gap: 8px;
-}
-.filters span {
+  }
+
+  .filters span {
     font-size: 13px;
-}
+  }
+
   .services-header {
     margin-inline: 16px;
-}
+  }
+
   .services-grid {
-    grid-template-columns: repeat(auto-fit, minmax(164px, 1fr));
-}
-.service-card {
+    grid-template-columns: repeat(auto-fit, minmax(164px, 164px));
+  }
+
+  .service-card {
     padding: 6px;
-}
-.service-card .price {
+  }
+
+  .service-card .price {
     margin-top: 8px;
     padding-top: 8px;
-}
+  }
+
   #header .navbar-brand img {
     max-height: 25px;
   }
@@ -527,4 +728,13 @@
   }
 
 
+}
+
+@media (max-width: 470.98px) {
+  .related-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .service-img-box img {
+    width: 100%;
+}
 }

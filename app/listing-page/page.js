@@ -115,7 +115,7 @@ export default function Page() {
                     <span className="people-name">Hair Botox</span>
                   </div>
                 </div>
-                <CartSlotSelector />
+                {/* <CartSlotSelector /> */}
               </div>
             </div>
           </div>
